@@ -1,4 +1,4 @@
-## v3.00
+## v3.0.0
  - Refactor to ES6 classes
  - Clean up APIs
 
