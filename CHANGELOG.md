@@ -1,36 +1,38 @@
 ## v3.0.0
- - Refactor to ES6 classes
- - Clean up APIs
+ - [refactored] functions to ES6 classes
+ - [changed] API naming standard
+ - [updated] documentation coverage
+ - [published] documentation site
 
 ## v2.0.0
- - API changes
- 	- `otplib.google.encode`
-	- `otplib.google.decode`
-	- `otplib.core.secret.generate`
- - Bumped `thirty-two` version
- - Added browserified version
- - Removed Grunt (Preference for `npm run`) 
- - Added some test
+ - [changed] API
+   - `otplib.google.encode`
+   - `otplib.google.decode`
+   - `otplib.core.secret.generate`
+ - [updated] `thirty-two` version
+ - [added] browserified version
+ - [removed] Grunt (Preference for `npm run`) 
+ - [added] some test
 	
 ## v1.1.2  
-  - Fix Bug in string to hex conversion resulting in failed Google Apps Code Generation|
+  - [fix] Bug in string to hex conversion resulting in failed Google Apps Code Generation
 
 ## v1.1.1
-  - Bug in decoding (uppercase) resulting in unsync tokens + 
-  - jshint fixes
+  - [fix] Bug in decoding (uppercase) resulting in unsync tokens + 
+  - [fix] errors highlighted by jshint
 
 ## v1.1.0     
- - Added check function to core 
- - readme change
+ - [added] check function to core 
+ - [updated] readme
  
 ## v1.0.0
- - Stable Release
+ - [note] Stable Release
  
 ## v0.0.3
- - Version Bump for publish
+ - [note] bumped version to publish
  
 ## v0.0.2
- - API movement
+ - [updated] API movement
  
 ## v0.0.1
- - First Prototype
+ - [note] First Prototype
