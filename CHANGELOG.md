@@ -3,6 +3,7 @@
  - [changed] API naming standard
  - [updated] documentation coverage
  - [published] documentation site
+ - [updated] secret generation to use the `crypto` module
 
 ## v2.0.0
  - [changed] API
