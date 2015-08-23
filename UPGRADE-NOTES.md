@@ -35,4 +35,10 @@ var otplib = require('otplib');
 var totp = otplib.totp;
 ```
 
+#### Compatibility Library
+
+In order to ease migration, you may use the v2 API compatible library.
+```javascript
+var otplib = require('otplib/v2');
+```
 
