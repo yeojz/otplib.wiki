@@ -27,7 +27,7 @@ _Secret_
 #### Requires
 If you want specific functionality, you may do 
 ```javascript
-var totp = require('otplib/totp')
+var totp = require('otplib/lib/totp')
 ``` 
 instead of 
 ```javascript
