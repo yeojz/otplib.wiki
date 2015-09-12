@@ -4,6 +4,7 @@
  - [updated] documentation coverage
  - [published] documentation site
  - [updated] secret generation to use the `crypto` module
+ - [note] Legacy support for v2.x.x via v2 adapter
 
 ## v2.0.0
  - [changed] API
