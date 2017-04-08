@@ -1,4 +1,4 @@
-## Table of Contents
+## Contents
 
 __General__
 
