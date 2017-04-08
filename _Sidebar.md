@@ -1,5 +1,7 @@
 ## Table of Contents
 
+__General__
+
 - [About](home)
 - [Changelog](changelog)
 
