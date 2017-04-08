@@ -1,7 +1,4 @@
-Upgrading v2 to v3
---
-
-#### Method Map:
+#### Method Changes and renames:
 
 _Google Authenticator_
 - `otplib.google.[METHOD]` -> `otplib.authenticator.[METHOD]`
@@ -35,7 +32,7 @@ var otplib = require('otplib');
 var totp = otplib.totp;
 ```
 
-#### Compatibility Library
+#### V2 Compatibility Library
 
 In order to ease migration, you may use the v2 API compatible library.
 ```javascript
