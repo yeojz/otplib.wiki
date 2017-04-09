@@ -1,24 +1,31 @@
 ## v4.0.0 (feature/4.0.0)
 
--   __code__
-    -   abstracted out functions
-    -   maintain both class based and functional based contracts
-    -   introduced SHA-256 and SHA-512 support for TOTP
-    -   import path for dependents changed. instead of `otplib/lib/classes/...`, it's `otplib/classes/...`
-    -   ES6 and babel transpiled. Therefore `require('otplib`).default` is needed at the moment.
--   __tests__
-    -   checked against RFC 4226 sample vectors  
-    -   checked against RFC 6238 sample vectors
-    -   added coverage reporting
-    -   brought up coverage to > 90%
--   __devops__
-    -   switched to yarn
-    -   normalised deployment process my other packages 
-    -   moved over to Circle CI
-    -   added coveralls support
--   __chore__
-    -   updated package dependencies
-    -   updated docs
+__code__
+
+-   abstracted out functions
+-   maintain both class based and functional based contracts
+-   introduced SHA-256 and SHA-512 support for TOTP
+-   import path for dependents changed. instead of `otplib/lib/classes/...`, it's `otplib/classes/...`
+-   ES6 and babel transpiled. Therefore `require('otplib`).default` is needed at the moment.
+
+__tests__
+
+-   checked against RFC 4226 sample vectors  
+-   checked against RFC 6238 sample vectors
+-   added coverage reporting
+-   brought up coverage to > 90%
+
+__devops__
+
+-   switched to yarn
+-   normalised deployment process my other packages 
+-   moved over to Circle CI
+-   added coveralls support
+
+__chore__
+
+-   updated package dependencies
+-   updated docs
 
 
 ## v3.0.0
@@ -43,7 +50,16 @@
 
 ## v1.1.2  
 
--   (fix) Bug in string to hex conversion resulting in failed Google Apps Code Generation
+__Bugfix__ 
+
+This release  addresses a few issues which caused unsynchronised tokens:
+
+-   An error in decoding the keys resulting in different tokens being generated.
+-   Error in hex sizes resulting from String to Hex conversion resulted in invalid Authenticator codes. Converted Hex should be in pairs.
+
+__Chore__ 
+-   JShint cleanup.
+
 
 ## v1.1.1
 
