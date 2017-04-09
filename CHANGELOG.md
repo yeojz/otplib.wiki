@@ -1,4 +1,11 @@
-## v4.0.0 (feature/4.0.0)
+
+## Release
+
+For more information, check out the Github [Releases](https://github.com/yeojz/otplib/releases) page. 
+This document only lists down future versions and Pre 1.1.0 release.
+
+### Pipeline
+#### feature/4.0.0
 
 __code__
 
@@ -27,62 +34,20 @@ __chore__
 -   updated package dependencies
 -   updated docs
 
+#### Pre v1.1.0 Changelogs
 
-## v3.0.0
-
--   (refactored) functions to ES6 classes
--   (changed) API naming standard
--   (updated) documentation coverage
--   (published) documentation site
--   (updated) secret generation to use the `crypto` module
--   (note) Legacy support for v2.x.x via v2 adapter
-
-## v2.0.0
-
--   (changed) API
-    -   `otplib.google.encode`
-    -   `otplib.google.decode`
--   `otplib.core.secret.generate`
--   (updated) `thirty-two` version
--   (added) browserified version
--   (removed) Grunt (Preference for `npm run`)
--   (added) some test
-
-## v1.1.2  
-
-__Bugfix__ 
-
-This release  addresses a few issues which caused unsynchronised tokens:
-
--   An error in decoding the keys resulting in different tokens being generated.
--   Error in hex sizes resulting from String to Hex conversion resulted in invalid Authenticator codes. Converted Hex should be in pairs.
-
-__Chore__ 
--   JShint cleanup.
-
-
-## v1.1.1
-
--   (fix) Bug in decoding (uppercase) resulting in unsync tokens +
--   (fix) errors highlighted by jshint
-
-## v1.1.0
-
--   (added) check function to core
--   (updated) readme
-
-## v1.0.0
+##### v1.0.0
 
 -   (note) Stable Release
 
-## v0.0.3
+##### v0.0.3
 
 -   (note) bumped version to publish
 
-## v0.0.2
+##### v0.0.2
 
 -   (updated) API movement
 
-## v0.0.1
+##### v0.0.1
 
 -   (note) First Prototype
