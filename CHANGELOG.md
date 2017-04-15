@@ -8,7 +8,7 @@ This document only lists down future versions and Pre 1.1.0 release.
 ---
 ## Pipeline
 
-- None planned - 
+None planned 
 
 ---
 
