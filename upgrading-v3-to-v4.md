@@ -7,7 +7,7 @@
     -   [Keyuri (Google Authenticator)](#keyuri-google-authenticator)
     -   [v2 compat](#v2-compat)
 -   [Deprecations](#deprecations)
-    -   [QR Code generation](#qr-code-generation)
+    -   [QR Code image](#qr-code-image)
 
 ---
 
@@ -40,9 +40,9 @@ The v2 compatibility layer was introduced with the code change from v2 to v3. We
 
 ### Deprecations
 
-#### QR Code generation
+#### QR Code image
 
-The QR Code generator method has been deprecated (getting the URL for QR Code is still present). 
+The QR Code image method has been deprecated. This __DOES NOT__ include the `keyuri` method for generating the otpauth url.
 
 Thus if you want to create the QR Code image, you will need to make use of a QR Code specific library to generate it. One example would be [qrcode](https://www.npmjs.com/package/qrcode). 
 
