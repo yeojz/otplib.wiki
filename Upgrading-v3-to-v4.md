@@ -23,6 +23,10 @@ Some compatibility files has been included, thus, you can use `const optlib = re
 
 All classes are now wrappers over their corresponding functions. Thus, if you prefer using functions over classes, then you can look those in the `core` folder instead.
 
+### class options
+
+Option is now a setter and getter method instead of a pure function 
+
 #### Directory changes
 
 Previously, in order to include classes, you would have had to import from `otplib/lib/classes/...`. 
