@@ -5,6 +5,7 @@
     -   [Function and Classes](#function-and-classes)
     -   [Directory changes](#directory-changes)
     -   [Keyuri (Google Authenticator)](#keyuri-google-authenticator)
+    -   [v2 compat](#v2-compat)
 -   [Deprecations](#deprecations)
     -   [QR Code generation](#qr-code-generation)
 
@@ -30,6 +31,10 @@ The build process now puts all these into the top level, which means that you wi
 #### Keyuri (Google Authenticator)
 
 The `keyuri` method now returns non-encoded URIs. So if you need to encode it, you will have to run it through `encodeURIComponent` manually.
+
+#### v2 compat
+
+The v2 compatibility layer was introduced with the code change from v2 to v3. We've kept it, but behaviour wise there may be some small differences depending on the classes. We've customarily gone back and ensured backward compatibility, but it's not guaranteed. Do update to v4 API or at the very least, v3 API. 
 
 ---
 
