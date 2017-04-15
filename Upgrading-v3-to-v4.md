@@ -3,6 +3,7 @@
 -   [Behaviour Changes](#behaviour-changes)
     -   [Compiled with Babel](#compiled-with-babel)
     -   [Function and Classes](#function-and-classes)
+    -   [Setting Options](#setting-options)
     -   [Directory changes](#directory-changes)
     -   [Keyuri (Google Authenticator)](#keyuri-google-authenticator)
     -   [v2 compat](#v2-compat)
@@ -23,9 +24,30 @@ Some compatibility files has been included, thus, you can use `const optlib = re
 
 All classes are now wrappers over their corresponding functions. Thus, if you prefer using functions over classes, then you can look those in the `core` folder instead.
 
-### class options
+### Setting Options
 
-Option is now a setter and getter method instead of a pure function 
+Previously, if you want to set custom options for a class, you would do the following:
+
+```js
+// set
+authenticator.options({
+  step: 60
+});
+
+// no get method
+```
+
+However, in v4, options are now a setter and getter methods. Thus, you would assign values are retrieve values as how you would an object. i.e.
+
+```js
+// set
+authenticator.options = {
+   step: 60
+}
+
+// get
+const opt = authenticator.options;
+```
 
 #### Directory changes
 
