@@ -76,7 +76,7 @@ Sample code using `qrcode` library:
 
 ```js
 import qrcode from 'qrcode';
-import otplib from 'optlib';
+import otplib from 'otplib';
 
 const otpauth = otplib.authenticator.keyuri('demo', 'otplib', secret);
 
