@@ -3,12 +3,7 @@
 ## Releases
 
 For more information, check out the Github [Releases](https://github.com/yeojz/otplib/releases) page. 
-This document only lists down future versions and Pre 1.1.0 release.
-
----
-## Pipeline
-
-None planned 
+This document only lists down changes in 1.1.0 release.
 
 ---
 
