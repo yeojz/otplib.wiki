@@ -19,7 +19,12 @@ As such there are now only 6 main sub-packages and other standalone compiled pac
 
 i.e.
 
+#### Entry Packages:
+
 ```js
+// All libraries
+import otplib from 'otplib';
+
 // Contains all functional interfaces for both HOTP and TOTP
 import core from 'otplib/core';
 
@@ -35,11 +40,12 @@ import authenticator from 'otplib/authenticator';
 
 // All utility methods used by the above classes
 import utils from 'otplib/utils';
+```
 
-// All libraries
-import otplib from 'otplib';
+#### Standalone Packages:
 
-// Standalone browser standalone.
+```js
+// Standalone browser package.
 import browser from 'otplib/browser';
 ```
 
