@@ -1,5 +1,6 @@
 ### Table of Contents
 
+-   [Deprecations](#deprecations)
 -   [Compilation Changes](#compilation-changes)
 -   [Directory Changes](#directory-changes)
 
