@@ -5,12 +5,17 @@
 
 ---
 
+### Deprecations
+
+v2 interface has finally been removed from the package
+
 ### Compilation Changes
 
 Previously, all files are compiled via babel and directly exported.
 As such, we have issues such as needing to do `var hotp = require('otplib/hotp').default`
 
-Following a switch to `rollup`, all exported modules are by default `cjs` format.
+Following a switch to `rollup`, all exported modules are by default `cjs` format and thus,
+you may just have `var hotp = require('otplib/hotp')`
 
 ### Directory changes
 
@@ -24,9 +29,30 @@ i.e.
 ```js
 // All libraries
 import otplib from 'otplib';
+// {
+//   Authenticator
+//   HOTP
+//   TOTP
+//   authenticator
+//   hotp
+//   totp
+// }
 
 // Contains all functional interfaces for both HOTP and TOTP
 import core from 'otplib/core';
+// {
+//   hotpCheck,
+//   hotpCounter,
+//   hotpDigest,
+//   hotpOptions,
+//   hotpSecret,
+//   hotpToken,
+//   totpCheck,
+//   totpCounter,
+//   totpOptions,
+//   totpSecret,
+//   totpToken
+// }
 
 // Contains HOTP Class Instance and HOTP Class
 import hotp from 'otplib/hotp';
