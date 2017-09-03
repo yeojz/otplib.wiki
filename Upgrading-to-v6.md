@@ -67,6 +67,17 @@ import authenticator from 'otplib/authenticator';
 
 // All utility methods used by the above classes
 import utils from 'otplib/utils';
+// {
+//   hexToInt,
+//   intToHex,
+//   isSameToken,
+//   leftPad,
+//   padSecret,
+//   removeSpaces,
+//   secretKey,
+//   setsOf,
+//   stringToHex
+// }
 ```
 
 #### Standalone Packages:
