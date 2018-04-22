@@ -40,8 +40,8 @@ decoded properly by authenticator.
 ```js
 import otplib from 'otplib';
 
-const DATA_BACKED_SECRET_KEY = createMyOwnSecretFunction();
-const secret = otplib.Authenticator.utils.encodeKey(DATA_BACKED_SECRET_KEY);
+const yourDataBackedSecret = createMyOwnSecretFunction();
+const secret = otplib.Authenticator.utils.encodeKey(yourDataBackedSecret);
 ```
 
 ---
