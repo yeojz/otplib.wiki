@@ -1,10 +1,10 @@
 **Table of Contents**
 
-- [Common(?) Issues](#common-issues)
+- [Common Issues](#common-issues)
   - [Angular and TypeScript](#angular-and-typescript)
   - [Generate secrets based on own data](#generate-secrets-based-on-own-data)
 
-## Common(?) Issues
+## Common Issues
 
 ### Angular and TypeScript
 
