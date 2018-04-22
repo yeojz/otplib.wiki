@@ -1,10 +1,10 @@
 **Table of Contents**
 
-- [Possible Issues](#possible-issues)
+
   - [Angular and TypeScript](#angular-and-typescript)
   - [Generate secrets based on own data](#generate-secrets-based-on-own-data)
 
-## Possible Issues
+---
 
 ### Angular and TypeScript
 
