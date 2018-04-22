@@ -1,7 +1,7 @@
 ### Table of Contents
 
--   [Feature](#feature)
-   -   [Look-backward validations](#look-backward-validations)
+- [Feature](#feature)
+   - [Look-backward validations](#look-backward-validations)
 
 ---
 
