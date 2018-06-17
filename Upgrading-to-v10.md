@@ -31,7 +31,7 @@ export default {
 
 This is to minimise confusion as well as simplify the TypeScript definitions.
 
-The classes are still available via the class prototype. i.e.
+The classes are still available via the instances. i.e.
 
 ```js
 # before
