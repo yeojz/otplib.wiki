@@ -31,4 +31,16 @@ export default {
 
 This is to minimise confusion as well as simplify the TypeScript definitions.
 
-The classes are still available via the class prototype. e.g. `otplib.hotp.HOTP`
+The classes are still available via the class prototype. i.e.
+
+```js
+# before
+const HOTP = otplib.HOTP
+const TOTP = otplib.TOTP
+const Authenticator = otplib.Authenticator
+
+# after
+const HOTP = otplib.hotp.HOTP
+const TOTP = otplib.totp.TOTP
+const Authenticator = otplib.authenticator.Authenticator
+```
