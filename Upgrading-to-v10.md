@@ -6,6 +6,8 @@
 
 ### Deprecations
 
+#### otplib/core default exports
+
 When importing the root module, i.e. `import otplib from 'otplib'`, the classes for `Authenticator`, `TOTP`, `HOTP` are no longer exported. Only their instances are exported. 
 
 ```js
