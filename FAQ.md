@@ -29,6 +29,8 @@ import { authenticator } from 'otplib/otplib-browser';
 authenticator.generateSecret();
 ```
 
+**EDIT** `v10.0.0` introduces TypeScript definitions.
+
 ---
 
 ### Generate secrets based on own data
