@@ -10,3 +10,4 @@
   - [v8](upgrading-to-v8)
   - [v8 to v9](upgrading-v8-to-v9)
   - [v10](upgrading-to-v10)
+  - [v11](upgrading-to-v11)
