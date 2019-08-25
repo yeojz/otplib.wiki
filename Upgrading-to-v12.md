@@ -114,10 +114,10 @@ import { Authenticator } from 'otplib';
 
 ```js
 (authenticator | totp | hotp).defaultOptions; // setter and getter
-// The current (authenticator | totp | hotp).options now returns defaults and transient options.
-// If you want to set the instance with new defaults, do use the following instead:
+// The current (authenticator | totp | hotp).options now returns 
+// defaults and transient options. If you want to set the instance
+// with new defaults, do use the following instead:
 // (authenticator|totp|hotp).clone(...);
-// Using clone also ensures some form of immutability of the instance.
 ```
 
 ## Options - epoch
