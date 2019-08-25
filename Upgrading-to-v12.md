@@ -96,5 +96,15 @@ import { Authenticator } from 'otplib';
 // Note: this was available for authenticator, but is expanded for totp and hotp.
 ```
 
+## Class Method - Deprecations
 
+```js
+(authenticator|totp|hotp).defaultOptions // setter and getter
+// This has been deprecated in favour of (authenticator|totp|hotp).clone(...)
+// Using clone also ensures some form of immutability of the instance.
+```
 
+## options.epoch
+
+**IMPORTANT** - epoch is now using JavaScript epoch instead of UNIX epoch. 
+i.e. `UNIX epoch * 1000` or `Date.now()`.
