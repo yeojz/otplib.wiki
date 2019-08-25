@@ -1,7 +1,5 @@
 > THIS DOC IS STILL WIP.
 
-> v12.x is a huge rewrite in terms of architecture and language.
-
 ## 1-1 Migration
 
 In order to ease migration, a module preset is provided for users coming from v11.x.
@@ -59,17 +57,44 @@ import { authenticator, hotp, totp } from 'otplib/preset-default';
 
 ## Class Method - Renames
 
-- `hotp.HOTP / hotp.getClass()` -> `import { HOTP } from 'otplib';`
-- `totp.HOTP / totp.getClass()` -> `import { TOTP } from 'otplib';`
-- `authenticator.HOTP / authenticator.getClass()` -> `import { Authenticator } from 'otplib';`
+```js
+hotp.HOTP 
+hotp.getClass()
+// to
+import { HOTP } from 'otplib';
 
+// ---------------------
+
+totp.HOTP 
+totp.getClass()
+// to
+import { TOTP } from 'otplib';
+
+// ---------------------
+
+authenticator.HOTP 
+authenticator.getClass()
+// to
+import { Authenticator } from 'otplib';
+
+// ---------------------
+
+(authenticator|totp|hotp).optionsAll
+// to
+(authenticator|totp|hotp).allOptions()` 
+// Note: changed from getter to a function call.
+ ```
 
 ## Class Method - New
 
-- `(authenticator|totp|hotp).clone()`
-- `(authenticator|totp|hotp).create()`
-- `(totp|hotp).keyuri()` - this was available for authenticator, but is expanded for totp and hotp.
+```js
+(authenticator|totp|hotp).clone()
 
+(authenticator|totp|hotp).create()
+
+(totp|hotp).keyuri()
+// Note: this was available for authenticator, but is expanded for totp and hotp.
+```
 
 
 
