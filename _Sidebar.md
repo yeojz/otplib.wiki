@@ -11,3 +11,4 @@
   - [v9](upgrading-to-v9)
   - [v10](upgrading-to-v10)
   - [v11](upgrading-to-v11)
+  - [v12](upgrading-to-v12)
