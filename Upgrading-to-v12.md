@@ -10,30 +10,12 @@ import { authenticator, hotp, totp } from 'otplib';
 
 // update to
 import { authenticator, hotp, totp } from 'otplib/preset-v11';
-// you might need to do a `npm install thirty-two`
-```
-
-## Imports
-
-The entry point of the module has changed. The default initialised classes are no longer found within core.
-
-```js
-// Update the following
-import otplib from 'otplib';
-import * as otplib from 'otplib';
-
-// to one of the following
-import * as otplib from 'otplib/preset-default';
-import { authenticator, hotp, totp } from 'otplib/preset-default';
-
-// or any one of the presets listed in README.md
+// you might need to do a `npm install thirty-two` as it is now moved to devDependencies.
 ```
 
 ## Dependencies
 
 As the package moved towards a more pluggable interface, they are now listed under devDependencies. As such, you would need to install the corresponding `npm` modules for the plugins. These are listed in the README.md.
-
-For example:
 
 ```bash
 # Past
@@ -43,6 +25,44 @@ npm install otplib
 npm install otplib thirty-two
 ```
 
+Removing it from the dependency was to align with the goal of having the library agnostic to base32 and crypto frameworks.
+
+## Imports
+
+### Change of entry points
+
+Previous versions of otplib exposed the initialised classes as an entry point, while you can get the classes via the prototype.
+
+```js
+// v11.x imports
+import { authenticator, hotp, totp } from 'otplib';
+
+// v11.x get classes
+const HOTP = hotp.HOTP; // or hotp.getClass();
+const TOTP = totp.TOTP; // or totp.getClass();
+const Authenticator = authenticator.Authenticator; // or authenticator.getClass();
+```
+
+In `v12`, that has been deprecated in favour of a more explicit imports. 
+
+Main imports are now the classes, while initialised versions are delegated to presets. This allows the module to have more flexibility in configuration.
+
+```js
+// Classes are now the default export
+import { HOTP, TOTP, Authenticator } from 'otplib';
+
+// initialised versions are in preset-*
+import { authenticator, hotp, totp } from 'otplib/preset-default';
+```
+
+## Method rename
+
+```
+hotp.HOTP / hotp.getClass() -> import { HOTP } from 'otplib';
+hotp.HOTP / hotp.getClass() -> import { HOTP } from 'otplib';
+```
+
+## New Methods
 
 # WORK-IN-PROGRESS
 
