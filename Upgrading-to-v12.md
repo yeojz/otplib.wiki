@@ -1,3 +1,5 @@
+> THIS DOC IS STILL WIP.
+
 > v12.x is a huge rewrite in terms of architecture and language.
 
 ## 1-1 Migration
@@ -55,14 +57,19 @@ import { HOTP, TOTP, Authenticator } from 'otplib';
 import { authenticator, hotp, totp } from 'otplib/preset-default';
 ```
 
-## Method rename
+## Class Method - Renames
 
-```
-hotp.HOTP / hotp.getClass() -> import { HOTP } from 'otplib';
-hotp.HOTP / hotp.getClass() -> import { HOTP } from 'otplib';
-```
+- `hotp.HOTP / hotp.getClass()` -> `import { HOTP } from 'otplib';`
+- `totp.HOTP / totp.getClass()` -> `import { TOTP } from 'otplib';`
+- `authenticator.HOTP / authenticator.getClass()` -> `import { Authenticator } from 'otplib';`
 
-## New Methods
 
-# WORK-IN-PROGRESS
+## Class Method - New
+
+- `(authenticator|totp|hotp).clone()`
+- `(authenticator|totp|hotp).create()`
+- `(totp|hotp).keyuri()` - this was available for authenticator, but is expanded for totp and hotp.
+
+
+
 
