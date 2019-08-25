@@ -14,7 +14,8 @@
 
 ## 1-1 Migration
 
-In order to ease migration, a module preset is provided for users coming from v11.x.
+In order to ease migration, a module preset (for the classes) is provided for users coming from v11.x. 
+There should be no change to the format of options which you use for v11.x.
 
 ```js
 // instead of
