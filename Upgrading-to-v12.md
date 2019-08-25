@@ -1,11 +1,23 @@
 > THIS DOC IS STILL WIP.
 
+<!-- TOC -->
+
+- [1-1 Migration](#1-1-migration)
+- [Dependencies](#dependencies)
+- [Imports - change of entry points](#imports---change-of-entry-points)
+- [Class Method - Renames](#class-method---renames)
+- [Class Method - New](#class-method---new)
+- [Class Method - Deprecations](#class-method---deprecations)
+- [Options - epoch](#options---epoch)
+
+<!-- /TOC -->
+
 ## 1-1 Migration
 
 In order to ease migration, a module preset is provided for users coming from v11.x.
 
 ```js
-// instead of 
+// instead of
 import { authenticator, hotp, totp } from 'otplib';
 
 // update to
@@ -15,7 +27,9 @@ import { authenticator, hotp, totp } from 'otplib/preset-v11';
 
 ## Dependencies
 
-As the package moved towards a more pluggable interface, they are now listed under devDependencies. As such, you would need to install the corresponding `npm` modules for the plugins. These are listed in the README.md.
+As the package moved towards a more pluggable interface, they are now listed under devDependencies.
+As such, you would need to install the corresponding `npm` modules for the plugins.
+These are listed in the README.md.
 
 ```bash
 # Past
@@ -25,13 +39,13 @@ npm install otplib
 npm install otplib thirty-two
 ```
 
-Removing it from the dependency was to align with the goal of having the library agnostic to base32 and crypto frameworks.
+Removing it from the dependency was to align with the goal of having the library agnostic
+to base32 and crypto frameworks.
 
-## Imports
+## Imports - change of entry points
 
-### Change of entry points
-
-Previous versions of otplib exposed the initialised classes as an entry point, while you can get the classes via the prototype.
+Previous versions of otplib exposed the initialised classes as an entry point, while you 
+can get the classes via the prototype.
 
 ```js
 // v11.x imports
@@ -43,9 +57,10 @@ const TOTP = totp.TOTP; // or totp.getClass();
 const Authenticator = authenticator.Authenticator; // or authenticator.getClass();
 ```
 
-In `v12`, that has been deprecated in favour of a more explicit imports. 
+In `v12`, that has been deprecated in favour of a more explicit imports.
 
-Main imports are now the classes, while initialised versions are delegated to presets. This allows the module to have more flexibility in configuration.
+Main imports are now the classes, while initialised versions are delegated to presets.
+This allows the module to have more flexibility in configuration.
 
 ```js
 // Classes are now the default export
@@ -58,21 +73,21 @@ import { authenticator, hotp, totp } from 'otplib/preset-default';
 ## Class Method - Renames
 
 ```js
-hotp.HOTP 
+hotp.HOTP
 hotp.getClass()
 // to
 import { HOTP } from 'otplib';
 
 // ---------------------
 
-totp.HOTP 
+totp.HOTP
 totp.getClass()
 // to
 import { TOTP } from 'otplib';
 
 // ---------------------
 
-authenticator.HOTP 
+authenticator.HOTP
 authenticator.getClass()
 // to
 import { Authenticator } from 'otplib';
@@ -81,30 +96,29 @@ import { Authenticator } from 'otplib';
 
 (authenticator|totp|hotp).optionsAll
 // to
-(authenticator|totp|hotp).allOptions()` 
+(authenticator|totp|hotp).allOptions()`
 // Note: changed from getter to a function call.
- ```
+```
 
 ## Class Method - New
 
 ```js
-(authenticator|totp|hotp).clone()
-
-(authenticator|totp|hotp).create()
-
-(totp|hotp).keyuri()
+(authenticator | totp | hotp).clone();
+(authenticator | totp | hotp).create();
+(totp | hotp).keyuri();
 // Note: this was available for authenticator, but is expanded for totp and hotp.
 ```
 
 ## Class Method - Deprecations
 
 ```js
-(authenticator|totp|hotp).defaultOptions // setter and getter
-// This has been deprecated in favour of (authenticator|totp|hotp).clone(...)
+(authenticator | totp | hotp).defaultOptions; // setter and getter
+// This has been deprecated in favour of:
+(authenticator|totp|hotp).clone(...);
 // Using clone also ensures some form of immutability of the instance.
 ```
 
-## options.epoch
+## Options - epoch
 
-**IMPORTANT** - epoch is now using JavaScript epoch instead of UNIX epoch. 
+**IMPORTANT** - options.epoch is now using JavaScript epoch instead of UNIX epoch.
 i.e. `UNIX epoch * 1000` or `Date.now()`.
