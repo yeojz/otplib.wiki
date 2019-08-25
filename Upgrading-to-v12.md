@@ -14,8 +14,8 @@
 
 ## 1-1 Migration
 
-In order to ease migration, a module preset (for the classes) is provided for users coming from v11.x. 
-There should be no change to the format of options which you use for v11.x.
+In order to ease migration, a module preset (for the classes) is provided for users coming
+from v11.x. There should be no change to the format of options which you use for v11.x.
 
 ```js
 // instead of
@@ -45,7 +45,7 @@ to base32 and crypto frameworks.
 
 ## Imports - change of entry points
 
-Previous versions of otplib exposed the initialised classes as an entry point, while you 
+Previous versions of otplib exposed the initialised classes as an entry point, while you
 can get the classes via the prototype.
 
 ```js
