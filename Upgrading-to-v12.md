@@ -23,7 +23,7 @@ import { authenticator, hotp, totp } from 'otplib';
 
 // update to
 import { authenticator, hotp, totp } from 'otplib/preset-v11';
-// you might need to do a `npm install thirty-two` as it is now moved to devDependencies.
+// you might need to `npm install thirty-two` as it has moved to devDependencies.
 ```
 
 ## Dependencies
