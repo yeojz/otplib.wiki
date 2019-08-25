@@ -2,13 +2,14 @@
 
 <!-- TOC -->
 
-- [1-1 Migration](#1-1-migration)
+- [1-1 Migration (for classes)](#1-1-migration-for-classes)
 - [Dependencies](#dependencies)
 - [Imports - change of entry points](#imports---change-of-entry-points)
 - [Class Method - Renames](#class-method---renames)
 - [Class Method - New](#class-method---new)
 - [Class Method - Deprecations](#class-method---deprecations)
 - [Options - epoch](#options---epoch)
+- [New Concepts](#new-concepts)
 
 <!-- /TOC -->
 
