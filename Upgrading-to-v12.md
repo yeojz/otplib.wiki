@@ -1,4 +1,3 @@
-> THIS DOC IS STILL WIP.
 
 <!-- TOC -->
 
