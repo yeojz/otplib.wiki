@@ -3,7 +3,7 @@
 <!-- TOC -->
 
 - [1-1 Migration (for classes)](#1-1-migration-for-classes)
-- [Dependencies](#dependencies)
+- [Management of Licenses](#management-of-licenses)
 - [Imports - change of entry points](#imports---change-of-entry-points)
 - [Class Method - Renames](#class-method---renames)
 - [Class Method - New](#class-method---new)
@@ -23,26 +23,19 @@ from v11.x. There should be no change to the format of options which you use for
 import { authenticator, hotp, totp } from 'otplib';
 
 // update to
-import { authenticator, hotp, totp } from 'otplib/preset-v11';
-// you might need to `npm install thirty-two` as it has moved to devDependencies.
+import { authenticator, hotp, totp } from '@otplib/preset-v11';
 ```
 
-## Dependencies
+## Management of License
 
-As the package moved towards a more pluggable interface, they are now listed under devDependencies.
-As such, you would need to install the corresponding `npm` modules for the plugins.
-These are listed in the README.md.
+As the package moved towards a more pluggable interface, the external dependencies are now found
+within the plugin modules. i.e. `thirty-two` which used to be listed in `otplib` 
+is within `@otplib/plugin-thirty-two` module. 
 
-```bash
-# Past
-npm install otplib
+As such, for projects in environments that are license sensitive, please do note on this update.
 
-# Now
-npm install otplib thirty-two
-```
-
-Removing it from the dependency was to align with the goal of having the library agnostic
-to base32 and crypto frameworks.
+Due to the above, as the browser module contains optimisation and have modules and may have different dependencies, it is no longer included within the `otplib` by default, to maintain the dependency parity 
+with the previous versions.
 
 ## Imports - change of entry points
 
@@ -66,10 +59,10 @@ This allows the module to have more flexibility in configuration.
 
 ```js
 // Classes are now the default export
-import { HOTP, TOTP, Authenticator } from 'otplib';
+import { HOTP, TOTP, Authenticator } from '@otplib/core';
 
 // initialised versions are in preset-*
-import { authenticator, hotp, totp } from 'otplib/preset-default';
+import { authenticator, hotp, totp } from '@otplib/preset-default';
 ```
 
 ## Class Method - Renames
