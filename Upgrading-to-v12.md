@@ -1,6 +1,7 @@
 
 <!-- TOC -->
 
+- [Scoped modules](#scoped-modules)
 - [1-1 Migration (for classes)](#1-1-migration-for-classes)
 - [Management of Licenses](#management-of-licenses)
 - [Imports - change of entry points](#imports---change-of-entry-points)
@@ -11,6 +12,13 @@
 - [New Concepts](#new-concepts)
 
 <!-- /TOC -->
+
+## Scoped modules
+
+This library is now broken down into multiple packages in order to support more crypto and base32 libraries
+as needed by different projects. These modules are now scoped under `@otplib/*` packages, with the exception of original `otplib` which acts as a quick-start package.
+
+All other `otplib-*` libraries that are not scoped are not maintained under this project.
 
 ## 1-1 Migration (for classes)
 
