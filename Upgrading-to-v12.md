@@ -10,6 +10,7 @@
 - [Class Method - Deprecations](#class-method---deprecations)
 - [Options - epoch](#options---epoch)
 - [New Concepts](#new-concepts)
+- [Browser Module](#browser-module)
 
 <!-- /TOC -->
 
@@ -130,3 +131,17 @@ i.e. `UNIX epoch * 1000` or `Date.now()`.
 
 - There are now `async` methods available.
 - All packages are classified into `core`, `plugin`, `preset` (and `tests`).
+
+## Browser Module
+
+If you have been using `otplib/otplib-browser`, 
+after upgrading to v12, you'll have to import buffer or link to buffer separately as it is now 
+marked as an external module during the build.
+
+i.e.
+```
+<script src="https://unpkg.com/@otplib/preset-browser@^12.0.0/buffer.js"></script>
+```
+
+For more information, refer to:
+https://github.com/yeojz/otplib/blob/master/packages/otplib-preset-browser/README.md
